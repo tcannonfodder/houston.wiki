@@ -61,6 +61,21 @@ For reference, here was our setup:
 
 ![](https://github.com/tcannonfodder/houston/blob/master/readme-images/misson-control-photo.png)
 
+## Getting the game started
+
+The Pilot:
+
+1. Boots up KSP
+2. Starts a flight with a ship that has the Telemachus antenna
+3. Opens up Telemachus, gets the URL to access Houston using their public IP address (e.g: http://192.168.1.1:8085/telemachus/houston/index.html)
+4. Distributes URL to Mission Control
+
+Mission Control:
+
+1. Opens up Chrome or Safari
+2. Copies the URL to access Houston
+3. Clicks the "Open" tab to get to their station
+
 ## Playing
 
 * Make time for breaks, and take advantage of the natural breaks in Kerbal Space Program. Let people stretch their legs, chat over some food, and get some coffee. Houston can be a little intense at times, so these moments to unwind keep things fun for everyone.
