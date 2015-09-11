@@ -14,7 +14,7 @@ To play Houston, you'll need:
 Houston's designed for 5 players ideally:
 
 1. The Pilot: The one who's flying the ship directly from Kerbal Space Program. Also the one controlling the Map View in KSP, which Mission Control will make heavy use of.
-2. ![](readme-images/boost.png) BOOST/EECOM: The person responsible for monitoring the fuel and power levels on the ship, and helps plan the power of maneuver burns (based on the current fuel levels and discussions with FIDO & SCIENCE)
+2. ![](https://github.com/tcannonfodder/houston/blob/master/readme-images/ground-track.png) BOOST/EECOM: The person responsible for monitoring the fuel and power levels on the ship, and helps plan the power of maneuver burns (based on the current fuel levels and discussions with FIDO & SCIENCE)
 3. FIDO: Responsible for calculating maneuvers based on current position, orbit info, and the ship's current velocity. FIDO also gets docking info and a (basic) Hohmann Transfer Tool to intercept a target, assuming the target and the ship orbit the same body.
 4. SCIENCE: Provides detailed information about the current target's distance, orbit, and velocity; analysis of the orbiting body; sensor readouts; and Ore levels. Essential for planning maneuvers, landings, and well... doing **SCIENCE**.
 5. CAPCOM: The main line of contact between the Pilot and the rest of Mission Control. Their job is to plan the next course of action, make sense of the data from Mission Control, and relay it back to the Pilot. Ideally someone who's played KSP or has a basic understanding of orbital mechanics. CAPCOM gets 3 "overview" screens they can use to keep track of basic flight stages:
