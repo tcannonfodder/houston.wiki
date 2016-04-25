@@ -35,7 +35,7 @@ The pilot computer will need to:
 [ngrok has a really great guide for getting started](https://ngrok.com/docs#expose), but here's the one-line command that should work for you:
 
 ```
-ngrok http 8085
+ngrok http -host-header="localhost:8085" 8085
 ```
 
 ### Getting the party started
