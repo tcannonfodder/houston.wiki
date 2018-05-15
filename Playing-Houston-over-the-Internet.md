@@ -2,7 +2,7 @@ Hey there! Want to play Houston with some friends, but you're spread across the 
 
 *Note: This guide's in beta. We haven't actually had a chance to try this out in a real game, but I've demoed that all the parts work.*
 
-In general, you should still have a good grasp on the [Local Rules](), since the Remote Rules are just a few additions.
+In general, you should still have a good grasp on the [Local Rules](https://github.com/tcannonfodder/houston/wiki/Playing-Houston-in-the-same-room), since the Remote Rules are just a few additions.
 
 ## Additional Equipment/Tools
 
